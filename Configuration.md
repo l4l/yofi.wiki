@@ -18,6 +18,8 @@ force_window = false
 # window_offsets = [500, -50] # in format [top_offset_pixels, left_offset_pixels]
 
 # font = "DejaVu Sans"
+# or you may use an absolute path, e.g:
+# font = "/usr/share/fonts/TTF/DejaVuSans.ttf"
 font_size = 24
 
 # Color of the app background
@@ -56,6 +58,11 @@ selected_font_color = 0xa6e22eff
 match_color = 0xe69f66ff
 
 margin = "5 10"
+
+# If set to true hides the desktop actions
+hide_actions = false
+# Specify left margin for action line
+action_left_margin = "60"
 
 # Additional spacing between list items.
 # By default there's a space around 10 pixels
