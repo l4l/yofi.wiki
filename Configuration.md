@@ -30,7 +30,7 @@ bg_color = 0x272822ee
 
 # HiDPI scaling factor; default is requested from compositor but
 # fractional values are truncated, so one may want to set it explicitly.
-scale = 3
+# scale = 3
 
 # TOML sections are scope config values for a related blocks.
 # This one for instance is for input field area.
@@ -62,7 +62,7 @@ margin = "5 10"
 # If set to true hides the desktop actions
 hide_actions = false
 # Specify left margin for action line
-action_left_margin = "60"
+action_left_margin = 60
 
 # Additional spacing between list items.
 # By default there's a space around 10 pixels
