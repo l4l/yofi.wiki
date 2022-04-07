@@ -1,3 +1,3 @@
 yofi has several logging levels, this could be changed either via `--verbose` or `--quiet` flags.
 
-The default logs are sent both to systemd journal and stdout. Optionally it is also possible to redirect it from the journal to a file with the `--log-file <path-to-file>` argument.
+By default logs are sent both to stdout and syslog. The last one may be disabled via `--disable-logger` argument. It is also possible to redirect logs to a file with the `--log-file <path-to-file>` argument.
