@@ -32,6 +32,10 @@ bg_color = 0x272822ee
 # fractional values are truncated, so one may want to set it explicitly.
 # scale = 3
 
+# Terminal emulator to use for apps that require terminal.
+# Certain apps like vim might not launch unless specified.
+#term = "alacritty -e"
+
 # TOML sections are scope config values for a related blocks.
 # This one for instance is for input field area.
 [input_text]
