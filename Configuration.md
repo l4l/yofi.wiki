@@ -82,7 +82,7 @@ icon_spacing = 5
 # More info: https://github.com/l4l/yofi/issues/76#issuecomment-1023631399 
 size = 16
 
-# For the icon search path
+# For the icon search path, by default "hicolor" is used which usually not what you want.
 theme = "Adwaita"
 
 # If no icon found for an entry, this one will be used instead
