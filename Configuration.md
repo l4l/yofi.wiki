@@ -17,6 +17,10 @@ force_window = false
 # if unset, renders window centered
 # window_offsets = [500, -50] # in format [top_offset_pixels, left_offset_pixels]
 
+# Similar to CSS border-radius for main window, for more details see corner_radius
+# for [input_text]
+corner_radius = "0"
+
 # font = "DejaVu Sans"
 # or you may use an absolute path, e.g:
 # font = "/usr/share/fonts/TTF/DejaVuSans.ttf"
@@ -45,10 +49,18 @@ bg_color = 0x75715eff
 
 # Margin/padding values are specified as in CSS but only in pixels.
 # So it's either a single value for all directions
-# or two values, the first for top/bottom and the second for left/right
-# or finally four values for top, right, bottom and left directions respectively.
+# or two values: the first for top/bottom and the second for left/right
+# or finally four values: for top, right, bottom and left directions respectively.
 margin = "5" # equivalent to "5 5 5 5"
 padding = "1.7 -4" # equivalent to "1.7 -4 1.7 -4"
+
+# Corner radius is the arc radius for the surrounding input box.
+# Similar to border-radius in CSS but only in pixels.
+# So it's either a single value for all corners
+# or two values: the first for top-left/bottom-right and the second for top-right/bottom-left
+# or finally four values: for top-left, top-right, bottom-right and bottom-left respectively.
+# By default the radius is a maximal possible value.
+# corner_radius = "1 2 3 4"
 
 # Section for items in the search results area.
 [list_items]
