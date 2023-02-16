@@ -30,8 +30,8 @@ font_size = 24
 # Colors are specified in 0xRRGGBBAA format
 bg_color = 0x272822ee
 # Border around background
-bg_border_color = 0xf8f8f2ff
-bg_border_width = 2.0
+bg_border_color = 0x131411ff
+# bg_border_width = 2.0
 
 # Color for the fonts
 # font_color = 0xf8f8f2ff
