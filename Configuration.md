@@ -103,6 +103,7 @@ theme = "Adwaita"
 
 # If no icon found for an entry, this one will be used instead
 fallback_icon_path = "/usr/share/icons/Adwaita/symbolic/categories/applications-engineering-symbolic.svg"
+```
 
 ## Entries blacklisting
 
