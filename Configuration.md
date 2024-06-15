@@ -102,8 +102,7 @@ size = 16
 theme = "Adwaita"
 
 # If no icon found for an entry, this one will be used instead
-fallback_icon_path = "/usr/share/icons/Adwaita/16x16/categories/applications-engineering-symbolic.symbolic.png"
-```
+fallback_icon_path = "/usr/share/icons/Adwaita/symbolic/categories/applications-engineering-symbolic.svg"
 
 ## Entries blacklisting
 
