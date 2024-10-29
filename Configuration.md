@@ -110,6 +110,7 @@ fallback_icon_path = "/usr/share/icons/Adwaita/symbolic/categories/applications-
 yofi searches default [XDG directories](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html) for a desktop files and then list these to the user. Eventually certain files are useless and you want to hide these, so simply follow this steps:
 
 1. Find the desktop filename for an unwanted app. E.g.: `grep 'Name=<name-of-the-app>' /usr/share/applications/**/**`.
+
 e.g. for Firefox:
 ```
 $ grep 'Name=Firefox' /usr/share/applications/**/**
@@ -118,6 +119,7 @@ $ grep 'Name=Firefox' /usr/share/applications/**/**
 ```
 
 2. Put this filename (not the full path) to the _$HOME/.config/yofi/blacklist_ (1 line - 1 blacklisted entry).
+
 e.g. for Firefox:
 blacklist.txt:
 ```
