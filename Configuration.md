@@ -119,7 +119,7 @@ $ grep 'Name=Firefox' /usr/share/applications/**/**
 /usr/share/applications/firefox.desktop:X-GNOME-FullName=Firefox Web Browser
 ```
 
-`blacklist.txt`:
+`blacklist`:
 ```
 firefox.desktop
 ```
