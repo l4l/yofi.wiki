@@ -14,8 +14,11 @@ height = 512
 # If set forces usage of basic window instead of Layer Shell wayland protocol
 force_window = false
 
-# if unset, renders window centered
+# If unset, renders window centered
 # window_offsets = [500, -50] # in format [top_offset_pixels, left_offset_pixels]
+
+# If set shrinks the height of the window
+# adaptive_height = true
 
 # Similar to CSS border-radius for main window, for more details see corner_radius
 # for [input_text]
@@ -74,7 +77,7 @@ font_color = 0xf8f8f2ff
 # Font color for an item that currently selected
 selected_font_color = 0xa6e22eff
 
-# if specified, search matches are emphasized with this color
+# If specified, search matches are emphasized with this color
 match_color = 0xe69f66ff
 
 margin = "5 10"
@@ -103,6 +106,10 @@ theme = "Adwaita"
 
 # If no icon found for an entry, this one will be used instead
 fallback_icon_path = "/usr/share/icons/Adwaita/symbolic/categories/applications-engineering-symbolic.svg"
+
+[mouse]
+# If set allows to select item or launch on mouse middle click
+# launch_on_middle = true
 ```
 
 ## Entries blacklisting
